@@ -18,7 +18,7 @@ class OtdRotationSync < Formula
   on_macos do
     on_arm do
       url "https://github.com/mackenzietsai/otd-rotation-sync/releases/download/v#{version}/otd-rotation-sync-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "f64f1604f2bf9cf3ba6e62adf4234604981daa396621811a260085c323dc72ce"
+      sha256 "3ab6b777599ccf1b65ff808ff85d9b109f1335873ffcb9c2588c02c54d3e8a52"
     end
   end
 
